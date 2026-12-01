@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently learning
+안녕하세요, 개발자 이경환입니다.
 
 
 ## 🌐 Socials:
